@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Yuliya 👋
 
-<!--
-**ylka1907/ylka1907** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Frontend Developer | React · Next.js · TypeScript
 
-Here are some ideas to get you started:
+I'm a frontend developer focused on building modern, responsive web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy understanding how things work under the hood, writing clean code, and continuously improving my engineering skills.
+
+### Tech Stack
+
+- **Languages:** JavaScript, TypeScript, HTML, CSS
+- **Frameworks & Libraries:** React, Next.js
+- **Styling:** Tailwind CSS
+- **Tools:** Git, GitHub, npm
+- **Currently learning:** Advanced React, application architecture, backend development
+
+### Featured Projects
+
+**SkyCast — Weather Application**
+
+A weather application with city search and real-time weather data.
+
+- React
+- Next.js
+- TypeScript
+- Zod
+- Open-Meteo API
+
+[Live Demo](https://ylka1907.github.io/weather-app/) · [Source Code](https://github.com/ylka1907/weather-app)
+
+**CatalogPro — Product Catalog**
+
+A web application for browsing and exploring a product catalog.
+
+[Live Demo](https://ylka1907.github.io/catalog-pro/)
+
+### Currently
+
+- Improving my frontend development skills
+- Learning application architecture and backend development
+- Building projects to gain practical experience
+
+---
+
+*Always learning. Always building.*
