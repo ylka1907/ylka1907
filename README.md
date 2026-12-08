@@ -32,7 +32,7 @@ A weather application with city search and real-time weather data.
 
 A web application for browsing and exploring a product catalog.
 
-[Live Demo](https://ylka1907.github.io/catalog-pro/)
+[Live Demo](https://ylka1907.github.io/catalog-pro/) · [Source Code](https://github.com/ylka1907/catalog-pro)
 
 ### Currently
 
